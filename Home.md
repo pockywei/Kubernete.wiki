@@ -18,7 +18,6 @@ curl -fsSL http：//mirrors.aliyun.com/docker-ce/linux/ubuntu/gpg | sudo apt-key
 ＃Step 3：写入软件源信息  
 sudo add-apt-repository“deb [arch = amd64] http://mirrors.aliyun.com/docker-ce/linux/ubuntu $（lsb_release -cs）stable
 
-
 # Step4：安装指定版本的Docker-CE
 apt-get update && apt-get install docker-ce=18.06.0~ce~3-0~ubuntu
 apt-get update && apt-get install docker.io
